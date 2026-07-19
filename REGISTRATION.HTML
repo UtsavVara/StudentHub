@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Student Registration Form">
+    <meta name="keywords" content="StudentHub, Registration">
+    <meta name="author" content="Your Name">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudentHub | Registration</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>StudentHub</h1>
+
+        <nav>
+            <a href="login.html">Login</a> |
+            <a href="about.html">About</a> |
+            <a href="dashboard.html">Dashboard</a> |
+            <a href="registration.html">Registration</a> |
+            <a href="attendance.html">Attendance</a> |
+            <a href="timetable.html">Time Table</a> |
+            <a href="exam.html">Exam</a> |
+            <a href="result.html">Result</a> |
+            <a href="library.html">Library</a> |
+            <a href="settings.html">Settings</a> |
+        </nav>
+
+    </header>
+
+    <hr>
+
+
+    <main>
+
+        <section>
+
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="name">Full Name :</label><br>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+
+                    <p>
+                        <label for="father">Father's Name :</label><br>
+                        <input type="text" id="father" name="father" required>
+                    </p>
+
+                    <p>
+                        <label for="mother">Mother's Name :</label><br>
+                        <input type="text" id="mother" name="mother" required>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth :</label><br>
+                        <input type="date" id="dob" name="dob" required>
+                    </p>
+
+                    <p>
+                        <label>Gender :</label><br>
+
+                        <input type="radio" id="male" name="gender">
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other" name="gender">
+                        <label for="other">Other</label>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Contact Information</legend>
+
+                    <p>
+                        <label for="email">Email :</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="mobile">Mobile Number :</label><br>
+                        <input type="tel" id="mobile" name="mobile" required>
+                    </p>
+
+                    <p>
+                        <label for="address">Address :</label><br>
+                        <textarea id="address" name="address" rows="4" cols="40"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="city">City :</label><br>
+                        <input type="text" id="city" name="city">
+                    </p>
+
+                    <p>
+                        <label for="state">State :</label><br>
+                        <input type="text" id="state" name="state">
+                    </p>
+
+                    <p>
+                        <label for="pincode">Pin Code :</label><br>
+                        <input type="number" id="pincode" name="pincode">
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Academic Information</legend>
+
+                    <p>
+                        <label for="course">Course :</label><br>
+
+                        <select id="course" name="course">
+
+                            <option>M.TECH</option>
+                            <option>B.Sc IT</option>
+                            <option>B.TECH</option>
+                            <option>BCA</option>
+
+                        </select>
+
+                    </p>
+
+                    <p>
+                        <label for="semester">Semester :</label><br>
+
+                        <select id="semester" name="semester">
+
+                            <option>Semester 1</option>
+                            <option>Semester 2</option>
+                            <option>Semester 3</option>
+                            <option>Semester 4</option>
+                            <option>Semester 5</option>
+                            <option>Semester 6</option>
+
+                        </select>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Account Details</legend>
+
+                    <p>
+                        <label for="password">Password :</label><br>
+                        <input type="password" id="password" name="password" required>
+                    </p>
+
+                    <p>
+                        <label for="confirm">Confirm Password :</label><br>
+                        <input type="password" id="confirm" name="confirm" required>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Other Details</legend>
+
+                    <p>
+                        <label>Hobbies :</label><br>
+
+                        <input type="checkbox"> Reading
+                        <input type="checkbox"> Coding
+                        <input type="checkbox"> Sports
+                        <input type="checkbox"> Music
+
+                    </p>
+
+                    <p>
+                        <label for="photo">Upload Photo :</label><br>
+                        <input type="file" id="photo">
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear Form">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+        <p>&copy; 2026 StudentHub. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

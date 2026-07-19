@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background-color:#F2F4F7;
+}
+
+header{
+    background-color:#2C3E50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:8px;
+}
+
+main{
+    width:80%;
+    margin:30px auto;
+    background-color:white;
+    padding:20px;
+    border:2px solid #27AE60;
+}
+
+section{
+    margin-top:20px;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+h2{
+    color:#2C3E50;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+h3{
+    color:#27AE60;
+    margin:15px 0;
+}
+
+p{
+    margin:10px 0;
+}
+
+fieldset{
+    border:2px solid #27AE60;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+legend{
+    color:#27AE60;
+    font-weight:bold;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:10px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+    margin-right:5px;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    width:auto;
+    padding:10px 20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table,
+th,
+td{
+    border:1px solid black;
+}
+
+th{
+    background-color:#27AE60;
+    color:white;
+}
+
+th,
+td{
+    padding:10px;
+    text-align:center;
+}
+
+ul{
+    margin-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+footer{
+    background-color:#2C3E50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
